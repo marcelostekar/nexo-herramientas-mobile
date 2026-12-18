@@ -1,0 +1,7 @@
+{
+  "appId": "com.nexoaudit.tools",
+  "appName": "Nexo Herramientas",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
