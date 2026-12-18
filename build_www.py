@@ -11,7 +11,8 @@ W.mkdir()
 native = (R / "src" / "native.js").read_text(encoding="utf-8")
 apps = [("utm", "Constructor de enlaces UTM", "UTM link builder"),
         ("firma-email", "Generador de firma de correo", "Email signature generator"),
-        ("roi-automatizacion", "Calculadora de ROI de automatización", "Automation ROI calculator")]
+        ("roi-automatizacion", "Calculadora de ROI de automatización", "Automation ROI calculator"),
+        ("detective-phishing", "Detective de phishing (juego)", "Phishing detective (game)")]
 for slug, es, en in apps:
     h = (D / f"{slug}.html").read_text(encoding="utf-8")
     h = h.replace("</body>", "<script>" + native + "</script></body>", 1)
